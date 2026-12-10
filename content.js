@@ -10,16 +10,29 @@ window.PORTFOLIO_DATA = {
   },
   "research": [
     {
-      "meta": "Master’s research · Donghua University · Research manuscript",
-      "title": "Small-pedestrian detection in aerial imagery",
-      "description": "Investigating how high-resolution feature pathways preserve small-object information in a compact detector. My work compares P2, attention and context-guided variants through controlled, repeated experiments on VisDrone2019-DET.",
+      "meta": "Current research · Donghua University · December 2026–present",
+      "title": "TinyShift phase stability in tiny-person detection",
+      "description": "A controlled diagnostic study of translation-phase and scale-dependent stability in tiny-person detection using frozen YOLO11n and plain P2 pathways. The work evaluates all 64 stride-8 input phases, three training seeds and matched false-positive operating points.",
+      "tags": [
+        "Computer vision",
+        "Evaluation robustness",
+        "Tiny-object detection"
+      ],
+      "highlight": "64 input phases",
+      "note": "Follow-on research begun after the earlier university application cycle. The manuscript is under supervisor review and has not been peer-reviewed or accepted.",
+      "link": "https://github.com/Nafisa-Rumman-Sauda/tinyshift-phase-stability"
+    },
+    {
+      "meta": "Earlier master’s research · Donghua University · 2026",
+      "title": "Downsampling-focused small-pedestrian detection",
+      "description": "An earlier research phase on high-resolution feature pathways and downsampling-related precision optimization for UAV pedestrian detection. This work preceded TinyShift and used a different research question and evaluation protocol.",
       "tags": [
         "Computer vision",
         "Multiscale features",
         "Controlled evaluation"
       ],
-      "highlight": "8.55% → 10.26%",
-      "note": "Three-seed mean validation AP-small across all classes with P2. Measured GPU latency increased from 11.27 to 12.75 ms/image.",
+      "highlight": "Earlier research phase",
+      "note": "The manuscript submission concluded without publication. This entry is retained as an unpublished historical project and is separate from the current TinyShift study.",
       "link": ""
     },
     {
